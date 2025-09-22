@@ -1,0 +1,5 @@
+{
+  "name": "Futuristic Game Hub",
+  "description": "A visually engaging and futuristic game selection page built with React and Tailwind CSS. Users can browse and select from a list of available games, with a design optimized for tablet and desktop screens.",
+  "requestFramePermissions": []
+}
